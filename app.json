@@ -1,0 +1,35 @@
+{
+  "expo": {
+    "name": "Rota Viva",
+    "slug": "rota-viva",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "scheme": "rotaviva",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSLocationWhenInUseUsageDescription": "O Rota Viva usa sua localizacao para sugerir destinos proximos.",
+        "NSCameraUsageDescription": "O Rota Viva usa a camera para registrar fotos da sua viagem.",
+        "NSPhotoLibraryUsageDescription": "O Rota Viva acessa sua galeria para escolher fotos do perfil."
+      }
+    },
+    "android": {
+      "permissions": [
+        "ACCESS_FINE_LOCATION",
+        "ACCESS_COARSE_LOCATION",
+        "CAMERA",
+        "READ_MEDIA_IMAGES"
+      ],
+      "adaptiveIcon": {
+        "backgroundColor": "#0F766E"
+      }
+    },
+    "web": {
+      "bundler": "metro"
+    }
+  }
+}
